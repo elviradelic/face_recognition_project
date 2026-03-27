@@ -1,0 +1,43 @@
+# Face Recognition Video Detection
+
+This project detects whether a target person appears in a video using the InsightFace face recognition model.
+
+## Requirements
+
+- Python 3.11
+- Microsoft Visual C++ Redistributable
+
+Download Visual C++ from:
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+Install the **x64 version**.
+
+## Setup
+
+Create virtual environment:
+
+python -m venv .venv
+
+Activate environment:
+
+Windows (PowerShell):
+
+.\.venv\Scripts\Activate.ps1
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+## Run project
+
+python -m app.main
+
+## Configuration
+
+Configuration parameters are defined in the `.env` file.
+
+Important parameters:
+
+- `INPUT_PATH` – path to video file
+- `TARGET_NAME` – target person name
+- `MATCH_THRESHOLD` – recognition threshold

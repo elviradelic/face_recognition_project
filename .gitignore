@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Video files
+samples/*.mp4
+samples/*.avi
+samples/*.mov
+samples/*.mkv
+
+# Output folders
+outputs/
+results/
+
+# Model files
+*.onnx
+*.pt
+*.pth
+
+# Ignore dataset (faces)
+known_faces/
+
+# Ignore images
+*.jpg
+*.jpeg
+*.png
